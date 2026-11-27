@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="320" viewBox="0 0 280 320" aria-hidden="true">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#ffe5a4"/><stop offset=".45" stop-color="#b88b40"/><stop offset="1" stop-color="#f4cf80"/></linearGradient>
+    <linearGradient id="s" x2="1" y2="1"><stop stop-color="#214333"/><stop offset="1" stop-color="#0b1d18"/></linearGradient>
+  </defs>
+  <g fill="none" stroke="url(#g)" stroke-width="3">
+    <path d="M140 14C170 34 205 34 248 35V178C245 240 202 278 140 307 78 278 35 240 32 178V35C75 34 110 34 140 14Z" fill="url(#s)" stroke-width="6"/>
+    <path d="M140 32C172 51 209 53 230 53V177C225 223 188 266 140 288 92 266 55 223 50 177V53C71 53 108 51 140 32Z" stroke-width="1.5" opacity=".8"/>
+    <path d="M65 68Q140 50 215 68M67 221Q140 250 213 221" opacity=".5"/>
+    <path d="M140 74V239 M80 152H200" opacity=".25"/>
+  </g>
+  <g stroke="#d6af60" fill="none" stroke-linecap="round">
+    <path d="M75 111q-36 51 0 103M205 111q36 51 0 103" stroke-width="2.4"/>
+    <path d="M82 123l-19-13M76 140l-25-4M72 159l-21 8M75 179l-20 15M198 123l19-13M204 140l25-4M208 159l21 8M205 179l20 15" stroke-width="2"/>
+  </g>
+  <text x="140" y="182" font-size="79" fill="url(#g)" text-anchor="middle" font-family="Georgia,serif" font-weight="bold" letter-spacing="-5">SP</text>
+  <path d="M102 201h76 M114 89h52 M128 97l12 9 12-9" stroke="#f1cb83" fill="none" stroke-width="2"/>
+  <text x="140" y="231" font-size="9" fill="#eac67c" text-anchor="middle" font-family="Georgia,serif" letter-spacing="3">AD ASTRA</text>
+</svg>

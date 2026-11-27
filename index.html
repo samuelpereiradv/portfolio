@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Portfólio de Samuel Pereira Santos, estudante de Ciência da Computação e estagiário de tecnologia.">
+  <meta name="theme-color" content="#101611">
+  <title>Samuel Pereira Santos | Portfólio RPG</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=MedievalSharp&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preload" as="image" href="assets/img/hero-landscape.svg">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <div class="embers" aria-hidden="true"></div>
+
+  <section id="welcome" class="welcome" aria-labelledby="welcome-title">
+    <div class="scroll" role="dialog" aria-modal="true" aria-labelledby="welcome-title" aria-describedby="intro-description">
+      <div class="rod"></div>
+      <div class="paper">
+        <div class="intro">
+          <span class="sigil" aria-hidden="true">❧</span>
+          <p class="kicker">Registro da Guilda Acadêmica</p>
+          <h1 id="welcome-title">Crônicas de<br>Samuel Pereira Santos</h1>
+          <p id="intro-description">Role o dado ancestral e descubra o início desta aventura.</p>
+          <button id="enter-roll" type="button"><span id="entry-die" aria-hidden="true">20</span><b>Rolar o D20</b></button>
+          <p id="entry-result" class="entry-result" aria-live="polite">O destino aguarda sua jogada...</p>
+          <button id="skip-intro" class="text-button" type="button">Pular introdução</button>
+        </div>
+      </div>
+      <div class="rod"></div>
+    </div>
+  </section>
+
+  <div id="portfolio" class="portfolio-locked">
+    <header class="hero" id="inicio">
+      <nav class="topbar" aria-label="Navegação principal">
+        <a class="brand" href="#inicio" aria-label="Início"><span class="brand-rune" aria-hidden="true"><span>S</span></span><span>Crônicas do Aventureiro</span></a>
+        <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-controls="nav-links" aria-expanded="false"><span aria-hidden="true">☰</span></button>
+        <div class="nav-links" id="nav-links">
+          <a href="#ficha">Ficha</a><a href="#jornada">Jornada</a><a href="#missoes">Missões</a><a href="#arsenal">Arsenal</a><a href="#contato">Contato</a>
+        </div>
+      </nav>
+      <div class="hero-content reveal">
+        <div class="hero-emblem" aria-hidden="true">✦ <span>✧</span> ✦</div>
+        <p class="eyebrow">Registro nº 001 • Guilda Acadêmica</p>
+        <h1 id="hero-title" tabindex="-1">Samuel Pereira Santos</h1>
+        <p class="hero-class">Estagiário de Tecnologia • Explorador de Soluções</p>
+        <p class="hero-intro">Transformo curiosidade, lógica e criatividade em experiências digitais úteis, acessíveis e bem construídas.</p>
+        <div class="hero-actions"><a class="btn primary" href="#missoes">Explorar projetos</a><a class="btn secondary" href="#contato">Convocar aventureiro</a></div>
+      </div>
+      <a class="scroll-hint" href="#ficha" aria-label="Ir para a ficha">⌄</a>
+    </header>
+
+    <main id="conteudo">
+      <section class="section sheet-section" id="ficha" aria-labelledby="titulo-ficha">
+        <div class="section-heading reveal"><span class="ornament">❧</span><p>Capítulo I</p><h2 id="titulo-ficha">Ficha do Personagem</h2></div>
+        <article class="character-sheet reveal">
+          <div class="portrait-panel">
+            <div class="portrait-frame">
+              <div class="portrait-placeholder" role="img" aria-label="Brasão medieval com as letras SP de Samuel Pereira Santos">
+                <img class="portrait-crest" src="assets/img/foto_minha.png" alt="" width="224" height="262">
+                <small>Emblema do aventureiro</small>
+              </div>
+            </div>
+            <div class="level-badge"><span>Nível</span><strong>07</strong></div>
+          </div>
+          <div class="identity-panel">
+            <div class="sheet-title-row"><div><span class="field-label">Nome</span><h3>Samuel Pereira Santos</h3></div><div class="alignment-seal" title="Criativo e determinado">CD</div></div>
+            <div class="identity-grid">
+              <div><span class="field-label">Classe</span><strong>Estagiário de Tecnologia</strong></div>
+              <div><span class="field-label">Origem</span><strong>Brasília, DF</strong></div>
+              <div><span class="field-label">Formação</span><strong>Ciência da Computação • UDF</strong></div>
+              <div><span class="field-label">Especialidade</span><strong>Python e desenvolvimento web</strong></div>
+            </div>
+            <div class="bio-scroll"><span class="field-label">História</span><p>Estudante de Ciência da Computação na UDF, bolsista pelo PROUNI e estagiário na Anatel. Busco unir programação, análise e design para resolver problemas reais. Este portfólio traduz meu hobby por RPG em uma experiência que também demonstra atenção a detalhes, acessibilidade e desenvolvimento front-end.</p></div>
+            <div class="xp-wrap"><div class="xp-label"><span>Progresso da jornada</span><strong>72%</strong></div><div class="xp-bar" role="progressbar" aria-label="Progresso narrativo da jornada" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100"><span data-width="72%" style="--target-width:72%"></span></div><p class="game-note">Números ilustrativos inspirados em RPG.</p></div>
+          </div>
+          <aside class="attributes-panel" aria-label="Atributos"><h3>Atributos</h3><div class="attributes">
+            <div class="attribute"><span>CRI</span><strong>16</strong><small>Criatividade</small></div><div class="attribute"><span>INT</span><strong>14</strong><small>Conhecimento</small></div><div class="attribute"><span>FOC</span><strong>15</strong><small>Disciplina</small></div><div class="attribute"><span>COM</span><strong>13</strong><small>Comunicação</small></div><div class="attribute"><span>APR</span><strong>20</strong><small>Aprendizado</small></div><div class="attribute"><span>RES</span><strong>15</strong><small>Resolução</small></div>
+          </div><button class="dice-btn" id="roll-dice" type="button"><span class="d20" aria-hidden="true">20</span> Rolar percepção</button><p class="dice-result" id="dice-result" aria-live="polite">O destino aguarda sua jogada...</p></aside>
+        </article>
+      </section>
+
+      <section class="section dark-section" id="jornada" aria-labelledby="titulo-jornada">
+        <div class="section-heading light reveal"><span class="ornament">⚜</span><p>Capítulo II</p><h2 id="titulo-jornada">Mapa da Jornada</h2></div>
+        <div class="timeline">
+          <article class="timeline-item reveal"><div class="timeline-icon">I</div><div class="timeline-card"><span class="period">2024 • SENAC</span><h3>Fundamentos da jornada</h3><p>Formação em Desenvolvimento de Sistemas, fortalecendo lógica, algoritmos e construção de aplicações.</p><div class="tags"><span>Lógica</span><span>Algoritmos</span><span>Sistemas</span></div></div></article>
+          <article class="timeline-item reveal"><div class="timeline-icon">II</div><div class="timeline-card"><span class="period">2025 • Projetos acadêmicos</span><h3>Primeiras expedições</h3><p>Criação de interfaces e aplicações em equipe, com prática de organização, prototipagem e entregas iterativas.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Scrum</span></div></div></article>
+          <article class="timeline-item reveal"><div class="timeline-icon">III</div><div class="timeline-card"><span class="period">2026 • UDF</span><h3>Ciência da Computação pelo PROUNI</h3><p>Ampliação da base acadêmica em computação, inteligência artificial e projeto de sistemas.</p><div class="tags"><span>Computação</span><span>IA</span><span>Prototipagem</span></div></div></article>
+          <article class="timeline-item reveal"><div class="timeline-icon">IV</div><div class="timeline-card"><span class="period">2026 • Anatel</span><h3>Experiência profissional</h3><p>Atuação como estagiário em ambiente profissional, desenvolvendo análise, colaboração e responsabilidade nas entregas.</p><div class="tags"><span>Análise</span><span>Colaboração</span><span>Entrega</span></div></div></article>
+        </div>
+      </section>
+
+      <section class="section" id="missoes" aria-labelledby="titulo-missoes">
+        <div class="section-heading reveal"><span class="ornament">♜</span><p>Capítulo III</p><h2 id="titulo-missoes">Missões Concluídas</h2></div>
+        <div class="quest-filters reveal" role="group" aria-label="Filtrar projetos"><button class="active" data-filter="all" aria-pressed="true">Todas</button><button data-filter="web" aria-pressed="false">POO</button><button data-filter="academic" aria-pressed="false">Acadêmicas</button><button data-filter="data" aria-pressed="false">Dados</button></div>
+        <p class="quest-count" id="quest-count" role="status" aria-live="polite">3 missões no registro</p>
+        <div class="quest-grid">
+          <article class="quest-card reveal" data-category="web"><div class="quest-number">Missão 01</div><div class="quest-icon">⚔</div><a href = "https://github.com/samuelpereiradv/Banco" target = "_blank"><h3>Casa da Moeda</h3></a><p>Um banco feito EM Python, utilizando-se Programação Orientada a Obejtos.</li><li>POO</li></ul><div class="reward"><span>Recompensa</span><strong>+250 XP</strong></div></article>
+          <article class="quest-card featured reveal" data-category="academic"><div class="ribbon">Missão principal</div><div class="quest-number">Missão 02</div><div class="quest-icon">🕮</div><a href = "https://github.com/samuelpereiradv/EduEnsino" target="_blank"> <h3>Sistema Acadêmico</h3></a><p>Aplicação focada em organização de um diário acadêmico.</p><ul><li>Python</li><li>Estrturas de Dados</li><li>Trabalho em equipe</li></ul><div class="reward"><span>Recompensa</span><strong>+500 XP</strong></div></article>
+          <article class="quest-card reveal" data-category="data"><div class="quest-number">Missão 03</div><div class="quest-icon">⛃</div><h3><a href="https://github.com/samuelpereiradv/Filtro-Geral-CSV" target = "_blank">Oráculo de Dados</h3></a><p>Aplicação Python com Tkinter para filtrar grandes arquivos CSV de forma rápida e eficiente utilizando processamento em chunks.</p><ul><li>Python</li><li>Planilhas</li><li>Pandas</li></ul><div class="reward"><span>Recompensa</span><strong>+350 XP</strong></div></article>
+        </div>
+      </section>
+
+      <section class="section dark-section" id="arsenal" aria-labelledby="titulo-arsenal">
+        <div class="section-heading light reveal"><span class="ornament">✥</span><p>Capítulo IV</p><h2 id="titulo-arsenal">Arsenal de Habilidades</h2></div>
+        <div class="arsenal-grid">
+          <article class="panel reveal"><h3>Grimório técnico</h3><div class="skill"><div><span>HTML & CSS</span><b>85</b></div><div class="skill-bar"><i data-width="85%" style="--target-width:85%"></i></div></div><div class="skill"><div><span>JavaScript</span><b>72</b></div><div class="skill-bar"><i data-width="72%" style="--target-width:72%"></i></div></div><div class="skill"><div><span>Python</span><b>68</b></div><div class="skill-bar"><i data-width="68%" style="--target-width:68%"></i></div></div><div class="skill"><div><span>Banco de Dados</span><b>62</b></div><div class="skill-bar"><i data-width="62%" style="--target-width:62%"></i></div></div></article>
+          <article class="panel reveal"><h3>Inventário</h3><div class="inventory-grid"><div><span>⌘</span><small>JavaScript</small></div><div><span>⑂</span><small>Git</small></div><div><span>◇</span><small>Kotlin</small></div><div><span>▦</span><small>Python</small></div><div><span>◉</span><small>SQL</small></div><div><span>↻</span><small>Ágil</small></div></div></article>
+          <article class="panel reveal"><h3>Talentos passivos</h3><div class="trait"><span>☀</span><div><strong>Aprendizagem rápida</strong><p>Transforma estudo em aplicação prática.</p></div></div><div class="trait"><span>♟</span><div><strong>Trabalho em equipe</strong><p>Colabora com respeito e organização.</p></div></div><div class="trait"><span>◎</span><div><strong>Foco em solução</strong><p>Divide desafios em etapas executáveis.</p></div></div></article>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contato" aria-labelledby="titulo-contato"><div class="contact-scroll reveal"><div class="wax-seal">SP</div><div><p class="eyebrow">Uma nova missão surgiu?</p><h2 id="titulo-contato">Envie um corvo</h2><p>Estou aberto a projetos acadêmicos, oportunidades de aprendizagem e desafios profissionais.</p><div class="contact-links" id="contact-links">
+              <span class="contact-link" data-contact="email"><span aria-hidden="true">✉</span> E-mail <small>Em breve</small></span>
+              <span class="contact-link" data-contact="linkedin"><span aria-hidden="true">◈</span> LinkedIn <small>Em breve</small></span>
+              <span class="contact-link" data-contact="github"><span aria-hidden="true">⑂</span> GitHub <small>Em breve</small></span>
+            </div>
+            <p class="contact-note" id="contact-note">Contatos ainda não informados. Configure-os em <code>assets/js/config.js</code> antes de publicar.</p></div></div></section>
+    </main>
+    <footer><span>❦</span><p>Forjado por Samuel Pereira Santos • <span id="year"></span></p><a href="#inicio">Voltar ao topo ↑</a></footer>
+  </div>
+</body>
+</html>
